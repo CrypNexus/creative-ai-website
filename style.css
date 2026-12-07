@@ -1,0 +1,60 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0b1f3a;
+  color: #eaf2ff;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+}
+.app {
+  width: 100%;
+  max-width: 640px;
+  padding: 20px;
+}
+header { text-align: center; margin-bottom: 16px; }
+h1 { margin: 0; color: #7cc4ff; }
+p { margin: 6px 0 0; color: #a9c4e6; }
+#chat {
+  background: #10294a;
+  border: 1px solid #24507f;
+  border-radius: 14px;
+  padding: 16px;
+  height: 55vh;
+  overflow-y: auto;
+  margin-bottom: 12px;
+}
+.message {
+  padding: 10px 14px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  max-width: 85%;
+  line-height: 1.4;
+}
+.user {
+  background: #2f7fe0;
+  margin-left: auto;
+}
+.ai {
+  background: #1b3f68;
+}
+form { display: flex; gap: 8px; }
+input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #3d6c9f;
+  background: #0e2440;
+  color: #eaf2ff;
+}
+button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 10px;
+  background: #7cc4ff;
+  color: #062038;
+  font-weight: bold;
+  cursor: pointer;
+}
+.note { text-align: center; font-size: 13px; }
