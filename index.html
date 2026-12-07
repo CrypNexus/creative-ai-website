@@ -3,24 +3,34 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Creative AI</title>
+<title>Bangladeshi AI</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main class="app">
   <header>
-    <h1>Creative AI</h1>
-    <p>Your first AI chat website</p>
+    <h1>🇧🇩 Bangladeshi AI</h1>
+    <p>Ask about Bangladesh, school, or anything else</p>
   </header>
+
+  <section class="settings">
+    <label for="language">Language</label>
+    <select id="language">
+      <option value="en">English</option>
+      <option value="bn">বাংলা</option>
+    </select>
+
+    <label for="api-key">Gemini API Key</label>
+    <input id="api-key" type="password" placeholder="Paste your Google AI Studio API key">
+    <p class="warning">Your key stays in this browser only. Never share it or put it in GitHub.</p>
+  </section>
 
   <section id="chat" aria-live="polite"></section>
 
   <form id="chat-form">
-    <input id="message" type="text" placeholder="Ask me something..." autocomplete="off" required>
+    <input id="message" type="text" placeholder="Ask Bangladeshi AI..." autocomplete="off" required>
     <button type="submit">Send</button>
   </form>
-
-  <p class="note">This demo replies with sample messages. Later, you can connect it to Google AI Studio.</p>
 </main>
 <script src="script.js"></script>
 </body>
